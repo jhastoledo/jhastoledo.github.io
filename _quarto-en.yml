@@ -6,14 +6,13 @@ project:
 website:
   title: "Jhonnes Toledo"
   description: "Data Scientist | M.Sc. in Physics. Data Science project portfolio."
+  open-graph:
+    image: https://jhonnestoledo.com.br/images/social-en.png
   navbar:
-    title: "Jhonnes Toledo <small>Data Scientist</small>"
-    logo: images/favicon.svg
-    logo-alt: ""
-    logo-href: /en/
+    title: false
     pinned: true
     collapse-below: lg
-    right:
+    left:
       - text: Home
         href: en/index.qmd
       - text: About
@@ -24,6 +23,7 @@ website:
         href: en/resume.qmd
       - text: Contact
         href: en/contact.qmd
+    right:
       - icon: github
         href: https://github.com/jhastoledo
         aria-label: GitHub

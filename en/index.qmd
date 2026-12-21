@@ -1,7 +1,6 @@
 ---
-pagetitle: "Jhonnes Toledo, Data Scientist"
+pagetitle: "Data Scientist, M.Sc. in Physics"
 description: "Data Scientist with a Master's in Physics. Portfolio covering demand forecasting, fraud detection, NLP and pricing."
-image: ../images/foto.jpg
 page-layout: full
 listing:
   id: highlights
@@ -18,9 +17,11 @@ listing:
 
 # Jhonnes Toledo
 
-[Data Scientist, M.Sc. in Physics]{.cargo}
+[Data Scientist\
+M.Sc. in Physics]{.cargo}
 
-[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG, Brazil]{.local}
+[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG\
+Brazil]{.local}
 
 ::: {.contatos}
 [[]{.bi .bi-envelope aria-hidden="true"} contato@jhonnestoledo.com.br](mailto:contato@jhonnestoledo.com.br)
