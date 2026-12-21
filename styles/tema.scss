@@ -240,6 +240,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
 // ---------- Tablet e celular ----------
 @media (max-width: 991.98px) {
   .navbar .navbar-brand-container { order: -1; margin-right: auto; }
+  .navbar .quarto-navbar-tools { display: none; } // vazio, empurrava o botão do menu
   .navbar .navbar-nav { flex-flow: row wrap; padding-block: .75rem; }
   .navbar .nav-item { flex: 1 0 100%; &.compact, &:last-child { flex: 0 0 auto; padding-right: 1.25rem; } }
   .navbar .nav-link { padding: .75rem .25rem; font-size: 1.05rem; }
