@@ -3,7 +3,21 @@ title: "Olist Reviews NLP"
 description: "Predicting review scores (1–5★) from Portuguese review text: TF-IDF + classical models vs. fine-tuned BERTimbau."
 categories: [NLP, Deep Learning]
 order: 2
+metric: "0.864"
+metric-label: "QWK with BERTimbau, versus 0.817 for the SVM"
 ---
+
+::: {.numeros}
+::: {}
+**0.864** QWK with BERTimbau, versus 0.817 for the SVM
+:::
+::: {}
+**147x** faster: the SVM advantage at inference
+:::
+::: {}
+**1 to 5** stars predicted from text
+:::
+:::
 
 ## Problem
 
@@ -22,6 +36,7 @@ Classical approach (TF-IDF with Logistic Regression, SVM and LightGBM) compared 
 Fine-tuned BERTimbau reached **QWK 0.8640**, versus 0.8169 for TF-IDF + SVM. But the SVM is about **147x faster** at inference and needs no GPU, and the project records that trade-off, not just the winner.
 
 ::: {.cta}
-[View code on GitHub](https://github.com/jhastoledo/olist_reviews_nlp){.primary}
+[Open the app](https://olistreviewsnlp-hgzovmxzounkw66isguhmt.streamlit.app/){.primary}
+[View code on GitHub](https://github.com/jhastoledo/olist_reviews_nlp)
 [Back to projects](../../projects.qmd)
 :::

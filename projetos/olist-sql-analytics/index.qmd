@@ -3,7 +3,21 @@ title: "Análise de e-commerce com SQL"
 description: "Modelagem relacional e SQL do básico ao avançado sobre ~100 mil pedidos de e-commerce brasileiro, com foco em perguntas de negócio."
 categories: [SQL, Análise de dados]
 order: 3
+metric: "17,6%"
+metric-label: "dos vendedores concentram 80% da receita"
 ---
+
+::: {.numeros}
+::: {}
+**17,6%** dos vendedores concentram 80% da receita
+:::
+::: {}
+**30** consultas SQL versionadas
+:::
+::: {}
+**9** tabelas no modelo relacional
+:::
+:::
 
 ## Problema
 

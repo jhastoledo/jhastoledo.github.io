@@ -3,7 +3,21 @@ title: "Credit Card Fraud Detection"
 description: "Classifying real fraudulent transactions under extreme class imbalance, on the classic ULB benchmark."
 categories: [Classification, Machine Learning]
 order: 4
+metric: "81%"
+metric-label: "of frauds caught, at 95% precision"
 ---
+
+::: {.numeros}
+::: {}
+**81%** of frauds caught, at 95% precision
+:::
+::: {}
+**0.826** PR-AUC on the test set
+:::
+::: {}
+**578:1** class imbalance
+:::
+:::
 
 ## Problem
 
@@ -22,6 +36,7 @@ Handling extreme class imbalance and choosing metrics suited to the problem, com
 With a **578:1** imbalance across 284,807 transactions, the model reached **PR-AUC 0.826**, recall 0.811 and precision 0.951 at a 0.264 threshold, chosen from the precision-recall curve rather than the 0.5 default. PR-AUC was used instead of ROC-AUC, which is misleading under extreme imbalance.
 
 ::: {.cta}
-[View code on GitHub](https://github.com/jhastoledo/credit_card_fraud){.primary}
+[Open the app](https://creditcardfraud-cmcvsav6capkwmbjkeuthe.streamlit.app/){.primary}
+[View code on GitHub](https://github.com/jhastoledo/credit_card_fraud)
 [Back to projects](../../projects.qmd)
 :::

@@ -3,7 +3,21 @@ title: "Previsão de vendas Rossmann"
 description: "Previsão de vendas diárias de 1.115 lojas a 6 semanas: modelos estatísticos clássicos vs. um modelo global de machine learning."
 categories: [Séries temporais, Machine Learning]
 order: 1
+metric: "9,7%"
+metric-label: "erro percentual médio (MAPE) no teste"
 ---
+
+::: {.numeros}
+::: {}
+**9,7%** erro percentual médio (MAPE) no teste
+:::
+::: {}
+**0,1321** RMSPE no teste
+:::
+::: {}
+**1.115** lojas em um único modelo
+:::
+:::
 
 ## Problema
 
@@ -22,6 +36,7 @@ Comparação entre modelos estatísticos clássicos especializados por loja e um
 Um único modelo global (LightGBM) alcançou **RMSPE 0,1321** e **MAPE 9,7%** no teste, vencendo o SARIMAX especializado em 3 das 4 séries comparadas. O projeto também documenta onde o modelo clássico ainda ganha: as 17 lojas de regime atípico.
 
 ::: {.cta}
-[Ver código no GitHub](https://github.com/jhastoledo/rossmann_forecast){.primary}
+[Abrir aplicação](https://rossmannforecast-mjpv8pupftrelfitrrm44n.streamlit.app/){.primary}
+[Ver código no GitHub](https://github.com/jhastoledo/rossmann_forecast)
 [Voltar aos projetos](../../projetos.qmd)
 :::

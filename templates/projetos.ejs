@@ -1,0 +1,14 @@
+```{=html}
+<div class="cards list">
+<% for (const item of items) { %>
+<article class="card-projeto" <%= metadataAttrs(item) %>>
+<div class="temas">
+<% for (const c of item.categories || []) { %><span class="tema"><%= c %></span><% } %>
+</div>
+<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<p><%= item.description %></p>
+<% if (item.metric) { %><div class="metrica"><strong><%= item.metric %></strong><span><%= item["metric-label"] %></span></div><% } %>
+</article>
+<% } %>
+</div>
+```

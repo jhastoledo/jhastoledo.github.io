@@ -1,34 +1,39 @@
 ---
-title: "Jhonnes Toledo"
-subtitle: "Cientista de Dados · Físico (M.Sc. em Ciência dos Materiais)"
+pagetitle: "Jhonnes Toledo, Cientista de Dados"
+description: "Cientista de Dados e Mestre em Física pela UFJF. Portfólio com previsão de demanda, detecção de fraudes, NLP e precificação."
 image: images/foto.jpg
+page-layout: full
 listing:
   id: destaques
   contents: projetos/*/index.qmd
-  type: default
+  template: templates/projetos.ejs
   sort: "order"
   max-items: 3
-  fields: [title, description]
-  categories: false
-about:
-  template: trestles
-  image-shape: round
-  image-width: 14em
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/jhastoledo
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/jhastoledo/
-    - icon: envelope
-      text: E-mail
-      href: mailto:contato@jhonnestoledo.com.br
 ---
 
-[\> transformando dados em decisões]{.lead-mono}
+::::::: {.inicio}
 
-Sou **mestre em Física pela UFJF** (Ciência dos Materiais) e **especialista em Ciência de Dados**, com **12 projetos publicados** que vão do modelo relacional em SQL ao aplicativo em produção.
+::::: {.perfil}
+![](images/foto.jpg){.foto fig-alt="Retrato de Jhonnes Toledo"}
+
+# Jhonnes Toledo
+
+[Cientista de Dados e Mestre em Física]{.cargo}
+
+[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG (região de Juiz de Fora)]{.local}
+
+::: {.contatos}
+[[]{.bi .bi-envelope aria-hidden="true"} contato@jhonnestoledo.com.br](mailto:contato@jhonnestoledo.com.br)
+[[]{.bi .bi-linkedin aria-hidden="true"} linkedin.com/in/jhastoledo](https://www.linkedin.com/in/jhastoledo/)
+[[]{.bi .bi-github aria-hidden="true"} github.com/jhastoledo](https://github.com/jhastoledo)
+:::
+:::::
+
+::::: {.conteudo}
+
+[Transformando dados em decisões]{.chamada}
+
+Sou **mestre em Física pela UFJF** e **especialista em Ciência de Dados**, com **12 projetos publicados** que vão do modelo relacional em SQL ao aplicativo em produção.
 Da física trago o rigor do método científico: formular hipóteses, medir com cuidado e desconfiar de resultados bons demais.
 Hoje aplico essa base em **Python, SQL, estatística e machine learning** para resolver problemas de negócio de ponta a ponta,
 da exploração dos dados à comunicação dos resultados.
@@ -46,4 +51,7 @@ Busco oportunidades como **Cientista de Dados Júnior** ou **Analista de Dados**
 ::: {#destaques}
 :::
 
-[Ver todos os projetos →](projetos.qmd)
+[Ver todos os projetos []{.bi .bi-arrow-right aria-hidden="true"}](projetos.qmd){.ver-todos}
+
+:::::
+:::::::

@@ -4,60 +4,117 @@ title: "About me"
 
 ## Background
 
-I am from **Juiz de Fora, Brazil**, and my education started in **Physics** at the Federal University of Juiz de Fora (UFJF).
-During my **Master's in Physics (Materials Science)** and as a researcher in applied physics, I worked on modeling complex
-systems and quantitative analysis of experimental data in Python: uncertainty propagation, validating models against
-measurements and communicating technical results.
+I live in **Aracitaba, Minas Gerais, Brazil**, and my education started in **Physics** at the Federal University of Juiz de Fora (UFJF).
+During my **Master's in Condensed Matter Physics**, on a CAPES scholarship, I characterized zinc mining waste using spectroscopy,
+thermal analysis and X-ray diffraction, processing and interpreting experimental data in search of solutions for tailings management.
 
 My **postgraduate degree in Data Science** completed the transition. Since then I have built complete projects, from raw
 data to deployed apps, with tabular data, time series and Portuguese text. I follow the same method in all of them:
 an explicit baseline before any complex model, a metric chosen for the problem (PR-AUC under imbalance, QWK for ordinal
 targets, RMSPE for forecasting) and SHAP to explain what the model learned.
 
-## Experience
+## Academic and research experience
 
-| Role | Where | Period |
-|---|---|---|
-| Data Scientist — independent projects (12 published projects) | Personal portfolio · Remote | Apr 2026 – present |
-| Applied Physics Researcher | Federal University of Juiz de Fora | Apr 2022 – Sep 2024 |
+::: {.etapa}
+[2022 – 2024]{.periodo}
+
+### Master's Researcher (CAPES scholarship)
+
+[Nanostructured Materials Laboratory, UFJF]{.onde}
+
+Processing, analysis and interpretation of experimental data. Results presented at a conference (2024) and at the 9th UFJF Graduate Workshop in Physics, where the poster received an **Honorable Mention** (2023).
+:::
+
+::: {.etapa}
+[2017 – 2020]{.periodo}
+
+### Outreach Scholarship, Science Fair
+
+[Physics Department, UFJF]{.onde}
+
+Organized science fairs and exhibitions, communicating scientific concepts in an accessible way to students and the general public.
+:::
 
 ## Education
 
-| Degree | Institution | Period |
-|---|---|---|
-| Postgraduate degree in Data Science | UNINASSAU | 2025 |
-| M.Sc. in Physics (Materials Science) | Federal University of Juiz de Fora | 2022 – 2024 |
-| B.Sc. in Physics | Federal University of Juiz de Fora | 2019 – 2022 |
+::: {.etapa}
+[05/2025 – 12/2025]{.periodo}
 
-**Certifications:** Ciência de Dados Impressionador (Hashtag Treinamentos, 2026) · Algorithms and Programming Logic (Hashtag Treinamentos, 2026)
+### Postgraduate degree in Data Science
+
+[Centro Universitário Maurício de Nassau (UNINASSAU)]{.onde}
+
+360-hour program covering Machine Learning, Deep Learning, Data Engineering, Statistics and Cloud Computing.
+:::
+
+::: {.etapa}
+[2022 – 2024]{.periodo}
+
+### M.Sc. in Physics (Condensed Matter Physics)
+
+[Federal University of Juiz de Fora (UFJF)]{.onde}
+
+Dissertation: Study of the spectroscopic, structural and thermal properties of jarosite from zinc mining by-products.
+:::
+
+::: {.etapa}
+[2019 – 2022]{.periodo}
+
+### B.Sc. in Physics
+
+[Federal University of Juiz de Fora (UFJF)]{.onde}
+
+Final project: ESPI technique applied to the detection of micromovements.
+:::
 
 ## Technical skills
 
 ::: {.skills}
 ::: {}
 #### Languages
-[Python]{.tag} [SQL]{.tag} [CTEs]{.tag} [Window functions]{.tag}
+[Python]{.tag} [SQL Server]{.tag} [MySQL]{.tag} [SQLite]{.tag}
 :::
 ::: {}
-#### Modeling
-[scikit-learn]{.tag} [XGBoost]{.tag} [LightGBM]{.tag} [statsmodels]{.tag} [Prophet]{.tag} [PyTorch]{.tag} [BERTimbau]{.tag}
+#### Machine Learning
+[scikit-learn]{.tag} [XGBoost]{.tag} [LightGBM]{.tag} [Optuna]{.tag} [Ray Tune]{.tag}
 :::
 ::: {}
-#### Interpretability & tuning
-[SHAP]{.tag} [Optuna]{.tag} [Ray Tune]{.tag} [Hypothesis testing]{.tag}
+#### Deep Learning & NLP
+[PyTorch]{.tag} [TensorFlow]{.tag} [Transformers]{.tag} [BERTimbau]{.tag} [TF-IDF]{.tag}
 :::
 ::: {}
-#### Visualization & BI
-[Power BI]{.tag} [Matplotlib]{.tag} [Seaborn]{.tag} [Plotly]{.tag} [GeoPandas]{.tag} [Folium]{.tag}
+#### Time series
+[statsmodels]{.tag} [SARIMAX]{.tag} [ETS]{.tag} [Prophet]{.tag}
 :::
 ::: {}
-#### Delivery
-[Streamlit]{.tag} [Git/GitHub]{.tag} [JupyterLab]{.tag} [conda]{.tag} [SQLite]{.tag}
+#### Statistics & interpretability
+[Hypothesis testing]{.tag} [Effect size]{.tag} [SHAP]{.tag}
 :::
 ::: {}
-#### Familiar with
-[R]{.tag} [AWS (fundamentals)]{.tag}
+#### Data & visualization
+[Pandas]{.tag} [NumPy]{.tag} [Matplotlib]{.tag} [Seaborn]{.tag} [Plotly]{.tag} [GeoPandas]{.tag} [Folium]{.tag} [Power BI]{.tag}
 :::
+::: {}
+#### Deployment & tools
+[Streamlit]{.tag} [Git]{.tag} [GitHub]{.tag} [JupyterLab]{.tag} [VS Code]{.tag} [conda]{.tag} [Claude]{.tag}
+:::
+::: {}
+#### Spoken languages
+[Portuguese (native)]{.tag} [English (intermediate)]{.tag}
+:::
+:::
+
+## Courses and certifications
+
+All from Hashtag Treinamentos (Brazil).
+
+::: {.certificados}
+- **Data Science (Ciência de Dados Impressionador)** [272 h, 2026]{.carga}
+- **Power BI Impressionador** [118 h, 2026]{.carga}
+- **SQL Impressionador (SQL Server and MySQL)** [92 h, 2026]{.carga}
+- **Claude Impressionador** [11 h, 2026]{.carga}
+- **Git and GitHub** [5 h, 2026]{.carga}
+- **Algorithms and Programming Logic** [2 h, 2026]{.carga}
 :::
 
 ## What I am looking for
