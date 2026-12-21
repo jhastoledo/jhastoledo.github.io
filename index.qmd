@@ -1,7 +1,6 @@
 ---
-pagetitle: "Jhonnes Toledo, Cientista de Dados"
+pagetitle: "Cientista de Dados e Mestre em Física"
 description: "Cientista de Dados e Mestre em Física pela UFJF. Portfólio com previsão de demanda, detecção de fraudes, NLP e precificação."
-image: images/foto.jpg
 page-layout: full
 listing:
   id: destaques
@@ -18,9 +17,11 @@ listing:
 
 # Jhonnes Toledo
 
-[Cientista de Dados e Mestre em Física]{.cargo}
+[Cientista de Dados\
+Mestre em Física]{.cargo}
 
-[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG (região de Juiz de Fora)]{.local}
+[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG\
+Região de Juiz de Fora]{.local}
 
 ::: {.contatos}
 [[]{.bi .bi-envelope aria-hidden="true"} contato@jhonnestoledo.com.br](mailto:contato@jhonnestoledo.com.br)

@@ -1,0 +1,18 @@
+<script>
+// O botão EN/PT leva à mesma página na outra língua, em vez de voltar ao início
+(() => {
+  const pares = [["sobre", "about"], ["projetos", "projects"], ["curriculo", "resume"], ["contato", "contact"]];
+  const ingles = document.documentElement.lang.startsWith("en");
+  const partes = location.pathname.replace(/^\/en(?=\/|$)/, "").split("/");
+  const destino = partes.map((parte) => {
+    const nome = parte.replace(/\.html$/, "");
+    const par = pares.find((p) => p[ingles ? 1 : 0] === nome);
+    return par ? parte.replace(nome, par[ingles ? 0 : 1]) : parte;
+  }).join("/") || "/";
+  const botao = [...document.querySelectorAll(".navbar .nav-link")].find((a) => a.textContent.trim() === (ingles ? "PT" : "EN"));
+  if (botao) {
+    botao.href = (ingles ? "" : "/en") + destino;
+    botao.setAttribute("aria-label", ingles ? "PT: versão em português" : "EN: English version");
+  }
+})();
+</script>

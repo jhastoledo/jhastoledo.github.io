@@ -1,11 +1,11 @@
 /*-- scss:defaults --*/
-$fundo:      #0b1016;
-$superficie: #131a23;
-$elevado:    #1a2430;
-$borda:      #263241;
-$texto:      #e8eef4;
-$suave:      #a3b1c0;
-$destaque:   #6cc9d8; // mesmo azul-petróleo do currículo, clareado para fundo escuro
+$fundo:      #0e0f11;
+$superficie: #17191c;
+$elevado:    #202327;
+$borda:      #2e3237;
+$texto:      #f1efec;
+$suave:      #aba9a5;
+$destaque:   #d8b98a; // única cor de destaque: etiquetas, links e cargo
 
 $body-bg: $fundo;
 $body-color: $texto;
@@ -48,19 +48,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid $destaque; outline-of
   padding: .7rem 0;
 }
 #quarto-header .navbar > .navbar-container { padding-inline: $margem; max-width: none; }
-.navbar-brand-container { margin: 0; }
-.navbar-brand { display: flex; align-items: center; }
-.navbar-logo { height: 40px; max-height: 40px; width: 40px; margin-right: .25rem; }
-.navbar-title {
-  font-family: $headings-font-family;
-  font-weight: 700;
-  font-size: 1.08rem;
-  line-height: 1.2;
-  color: $texto;
-  small { display: block; font: 400 .82rem/1.35 $font-family-sans-serif; color: $suave; }
-}
+.navbar-brand-container { display: none; }
 .navbar .navbar-nav { align-items: center; gap: .15rem; }
 .navbar .nav-link { font-size: .97rem; font-weight: 500; padding: .5rem .8rem; color: $suave; &:hover { color: $texto; } }
+.navbar .navbar-nav:first-child .nav-item:first-child .nav-link { padding-left: 0; }
 .navbar .nav-link.active { color: $texto; box-shadow: inset 0 -2px 0 $destaque; }
 .navbar .navbar-toggler { border: 1px solid $borda; border-radius: 10px; padding: .5rem .65rem; margin: 0; color: $texto; &:focus { box-shadow: none; } }
 
@@ -84,7 +75,8 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   figure { margin: 0; }
   h1 { font-size: 2rem; font-weight: 800; margin: 1.5rem 0 .35rem; }
   .cargo { color: $destaque; font-weight: 500; font-size: 1.05rem; }
-  .local { display: block; color: $suave; font-size: .94rem; margin-top: .5rem; }
+  .cargo { display: block; line-height: 1.5; }
+  .local { display: block; position: relative; padding-left: 1.6rem; color: $suave; font-size: .94rem; line-height: 1.5; margin-top: .9rem; .bi { position: absolute; left: 0; } }
 }
 .contatos {
   margin-top: 1.5rem;
@@ -239,11 +231,11 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
 
 // ---------- Tablet e celular ----------
 @media (max-width: 991.98px) {
-  .navbar .navbar-brand-container { order: -1; margin-right: auto; }
+  .navbar .navbar-toggler { margin-left: auto; }
   .navbar .quarto-navbar-tools { display: none; } // vazio, empurrava o botão do menu
   .navbar .navbar-nav { flex-flow: row wrap; padding-block: .75rem; }
   .navbar .nav-item { flex: 1 0 100%; &.compact, &:last-child { flex: 0 0 auto; padding-right: 1.25rem; } }
-  .navbar .nav-link { padding: .75rem .25rem; font-size: 1.05rem; }
+  .navbar .nav-item .nav-link { padding: .75rem 0 !important; font-size: 1.05rem; }
   .navbar .nav-link.active { box-shadow: none; color: $destaque; }
   .inicio { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; padding-top: 0; }
   .perfil { position: static; }

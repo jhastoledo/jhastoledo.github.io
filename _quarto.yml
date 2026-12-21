@@ -17,7 +17,6 @@ website:
   site-url: "https://jhonnestoledo.com.br"
   repo-url: "https://github.com/jhastoledo/jhastoledo.github.io"
   favicon: images/favicon.svg
-  open-graph: true
   search: false
   page-navigation: false
   back-to-top-navigation: true
@@ -38,6 +37,7 @@ format:
   html:
     theme: [cosmo, styles/tema.scss]
     highlight-style: github-dark
+    include-after-body: templates/idioma.html
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
