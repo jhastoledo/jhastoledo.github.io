@@ -3,7 +3,21 @@ title: "Preço de imóveis em King County"
 description: "Predição do preço de 21.613 casas na região de Seattle, com análise geográfica (GeoPandas + Folium) e otimização com Ray Tune."
 categories: [Regressão, Dados geoespaciais]
 order: 5
+metric: "11,5%"
+metric-label: "de erro médio (MAPE), contra 43,8% do baseline"
 ---
+
+::: {.numeros}
+::: {}
+**11,5%** de erro médio (MAPE), contra 43,8% do baseline
+:::
+::: {}
+**0,911** de R² em escala log
+:::
+::: {}
+**21.613** casas analisadas
+:::
+:::
 
 ## Problema
 
@@ -22,6 +36,7 @@ Análise geográfica com GeoPandas e Folium, transformação logarítmica do alv
 O XGBoost otimizado com Ray Tune + Optuna alcançou **R² 0,911** (escala log), **MAPE 11,5%** e MAE de US$ 64.191, contra MAPE de 43,8% do baseline e 19,9% da regressão linear. A análise SHAP mostrou que a vista para a água, presente em só 163 casas, eleva o preço em cerca de 35% quando existe.
 
 ::: {.cta}
-[Ver código no GitHub](https://github.com/jhastoledo/house_prices_kc){.primary}
+[Abrir aplicação](https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador){.primary}
+[Ver código no GitHub](https://github.com/jhastoledo/house_prices_kc)
 [Voltar aos projetos](../../projetos.qmd)
 :::

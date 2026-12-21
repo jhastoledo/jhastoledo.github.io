@@ -3,7 +3,21 @@ title: "King County House Prices"
 description: "Predicting prices of 21,613 houses in the Seattle area, with geographic analysis (GeoPandas + Folium) and Ray Tune optimization."
 categories: [Regression, Geospatial data]
 order: 5
+metric: "11.5%"
+metric-label: "mean error (MAPE), versus 43.8% for the baseline"
 ---
+
+::: {.numeros}
+::: {}
+**11.5%** mean error (MAPE), versus 43.8% for the baseline
+:::
+::: {}
+**0.911** R² on the log scale
+:::
+::: {}
+**21,613** houses analyzed
+:::
+:::
 
 ## Problem
 
@@ -22,6 +36,7 @@ Geographic analysis with GeoPandas and Folium, log transformation of the target 
 XGBoost tuned with Ray Tune + Optuna reached **R² 0.911** (log scale), **MAPE 11.5%** and MAE of US$64,191, versus 43.8% MAPE for the baseline and 19.9% for linear regression. SHAP analysis showed that waterfront, present in only 163 houses, raises the price by about 35% when it exists.
 
 ::: {.cta}
-[View code on GitHub](https://github.com/jhastoledo/house_prices_kc){.primary}
+[Open the app](https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador){.primary}
+[View code on GitHub](https://github.com/jhastoledo/house_prices_kc)
 [Back to projects](../../projects.qmd)
 :::

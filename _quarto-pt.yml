@@ -7,9 +7,14 @@ project:
     - "!README.md"
 website:
   title: "Jhonnes Toledo"
-  description: "Cientista de Dados | Físico (M.Sc. em Ciência dos Materiais). Portfólio de projetos de Ciência de Dados."
+  description: "Cientista de Dados | Mestre em Física. Portfólio de projetos de Ciência de Dados."
   navbar:
-    left:
+    title: "Jhonnes Toledo <small>Cientista de Dados</small>"
+    logo: images/favicon.svg
+    logo-alt: ""
+    pinned: true
+    collapse-below: lg
+    right:
       - text: Início
         href: index.qmd
       - text: Sobre
@@ -20,7 +25,6 @@ website:
         href: curriculo.qmd
       - text: Contato
         href: contato.qmd
-    right:
       - icon: github
         href: https://github.com/jhastoledo
         aria-label: GitHub

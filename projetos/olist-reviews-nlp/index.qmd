@@ -3,7 +3,21 @@ title: "NLP de avaliações Olist"
 description: "Previsão da nota (1–5★) a partir do texto de avaliações em português: TF-IDF + modelos clássicos vs. fine-tuning do BERTimbau."
 categories: [NLP, Deep Learning]
 order: 2
+metric: "0,864"
+metric-label: "de QWK com BERTimbau, contra 0,817 do SVM"
 ---
+
+::: {.numeros}
+::: {}
+**0,864** de QWK com BERTimbau, contra 0,817 do SVM
+:::
+::: {}
+**147x** mais rápido: a vantagem do SVM em inferência
+:::
+::: {}
+**1 a 5** estrelas previstas a partir do texto
+:::
+:::
 
 ## Problema
 
@@ -22,6 +36,7 @@ Abordagem clássica (TF-IDF com Regressão Logística, SVM e LightGBM) comparada
 O BERTimbau fine-tunado alcançou **QWK 0,8640**, contra 0,8169 do TF-IDF + SVM. Mas o SVM é cerca de **147x mais rápido** em inferência e dispensa GPU, e o projeto registra esse trade-off, não só o vencedor.
 
 ::: {.cta}
-[Ver código no GitHub](https://github.com/jhastoledo/olist_reviews_nlp){.primary}
+[Abrir aplicação](https://olistreviewsnlp-hgzovmxzounkw66isguhmt.streamlit.app/){.primary}
+[Ver código no GitHub](https://github.com/jhastoledo/olist_reviews_nlp)
 [Voltar aos projetos](../../projetos.qmd)
 :::

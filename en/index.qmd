@@ -1,34 +1,39 @@
 ---
-title: "Jhonnes Toledo"
-subtitle: "Data Scientist · Physicist (M.Sc. in Materials Science)"
+pagetitle: "Jhonnes Toledo, Data Scientist"
+description: "Data Scientist with a Master's in Physics. Portfolio covering demand forecasting, fraud detection, NLP and pricing."
 image: ../images/foto.jpg
+page-layout: full
 listing:
   id: highlights
   contents: projects/*/index.qmd
-  type: default
+  template: ../templates/projetos.ejs
   sort: "order"
   max-items: 3
-  fields: [title, description]
-  categories: false
-about:
-  template: trestles
-  image-shape: round
-  image-width: 14em
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/jhastoledo
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/jhastoledo/
-    - icon: envelope
-      text: Email
-      href: mailto:contato@jhonnestoledo.com.br
 ---
 
-[\> turning data into decisions]{.lead-mono}
+::::::: {.inicio}
 
-I hold a **Master's in Physics from UFJF** (Materials Science) and a **postgraduate degree in Data Science**, with **12 published projects** ranging from relational SQL models to apps in production.
+::::: {.perfil}
+![](../images/foto.jpg){.foto fig-alt="Portrait of Jhonnes Toledo"}
+
+# Jhonnes Toledo
+
+[Data Scientist, M.Sc. in Physics]{.cargo}
+
+[[]{.bi .bi-geo-alt aria-hidden="true"} Aracitaba, MG, Brazil]{.local}
+
+::: {.contatos}
+[[]{.bi .bi-envelope aria-hidden="true"} contato@jhonnestoledo.com.br](mailto:contato@jhonnestoledo.com.br)
+[[]{.bi .bi-linkedin aria-hidden="true"} linkedin.com/in/jhastoledo](https://www.linkedin.com/in/jhastoledo/)
+[[]{.bi .bi-github aria-hidden="true"} github.com/jhastoledo](https://github.com/jhastoledo)
+:::
+:::::
+
+::::: {.conteudo}
+
+[Turning data into decisions]{.chamada}
+
+I hold a **Master's in Physics from UFJF** and a **postgraduate degree in Data Science**, with **12 published projects** ranging from relational SQL models to apps in production.
 Physics taught me the rigor of the scientific method: forming hypotheses, measuring carefully and distrusting results
 that look too good. Today I apply that foundation with **Python, SQL, statistics and machine learning** to solve business
 problems end to end, from data exploration to communicating results.
@@ -46,4 +51,7 @@ I am looking for opportunities as a **Junior Data Scientist** or **Data Analyst*
 ::: {#highlights}
 :::
 
-[See all projects →](projects.qmd)
+[See all projects []{.bi .bi-arrow-right aria-hidden="true"}](projects.qmd){.ver-todos}
+
+:::::
+:::::::

@@ -3,7 +3,21 @@ title: "Rossmann Sales Forecasting"
 description: "Daily sales forecasting for 1,115 stores, 6 weeks ahead: classical statistical models vs. a single global machine learning model."
 categories: [Time series, Machine Learning]
 order: 1
+metric: "9.7%"
+metric-label: "mean percentage error (MAPE) on the test set"
 ---
+
+::: {.numeros}
+::: {}
+**9.7%** mean percentage error (MAPE) on the test set
+:::
+::: {}
+**0.1321** RMSPE on the test set
+:::
+::: {}
+**1,115** stores in a single model
+:::
+:::
 
 ## Problem
 
@@ -22,6 +36,7 @@ Comparison between classical statistical models fitted per store and a single gl
 A single global model (LightGBM) reached **RMSPE 0.1321** and **MAPE 9.7%** on the test set, beating the specialized SARIMAX in 3 of the 4 series compared. The project also documents where the classical model still wins: the 17 stores with atypical behavior.
 
 ::: {.cta}
-[View code on GitHub](https://github.com/jhastoledo/rossmann_forecast){.primary}
+[Open the app](https://rossmannforecast-mjpv8pupftrelfitrrm44n.streamlit.app/){.primary}
+[View code on GitHub](https://github.com/jhastoledo/rossmann_forecast)
 [Back to projects](../../projects.qmd)
 :::

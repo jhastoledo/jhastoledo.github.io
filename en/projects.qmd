@@ -1,16 +1,12 @@
 ---
 title: "Projects"
-description: "Data Science projects, from the business problem to the result. The full code for each one is on GitHub."
+description: "From the business problem to the result. The full code for each project is on GitHub."
+page-layout: full
 listing:
   id: list
   contents: projects/*/index.qmd
-  type: grid
-  grid-columns: 3
+  template: ../templates/projetos.ejs
   sort: "order"
-  categories: true
-  fields: [title, description, categories]
-  filter-ui: false
-  sort-ui: false
 ---
 
 ::: {#list}
@@ -18,11 +14,11 @@ listing:
 
 ## More projects
 
-| Project | Topic |
-|---|---|
-| [co2_emissions_canada](https://github.com/jhastoledo/co2_emissions_canada) | Regression: vehicle CO₂ emissions from specifications |
-| [ibm-attrition](https://github.com/jhastoledo/ibm-attrition) | Classification: employee attrition prediction |
-| [customer_segmentation_online_retail](https://github.com/jhastoledo/customer_segmentation_online_retail) | Customer segmentation and RFM analysis in e-commerce |
-| [customer-segmentation-mall](https://github.com/jhastoledo/customer-segmentation-mall) | Customer clustering |
-| [wine_quality_capstone](https://github.com/jhastoledo/wine_quality_capstone) | Wine quality from physicochemical properties |
-| [california_housing](https://github.com/jhastoledo/california_housing) | Regression with California census data |
+::: {.mais-projetos}
+- [CO₂ emissions in Canada](https://github.com/jhastoledo/co2_emissions_canada) [Regression]{.tema} Vehicle emissions from specifications
+- [Employee attrition (IBM)](https://github.com/jhastoledo/ibm-attrition) [Classification]{.tema} Predicting who is likely to leave
+- [Online retail customers](https://github.com/jhastoledo/customer_segmentation_online_retail) [Segmentation]{.tema} Segmentation and RFM analysis in e-commerce
+- [Mall customers](https://github.com/jhastoledo/customer-segmentation-mall) [Segmentation]{.tema} Customer clustering
+- [Wine quality](https://github.com/jhastoledo/wine_quality_capstone) [Machine Learning]{.tema} Quality from physicochemical properties
+- [California housing](https://github.com/jhastoledo/california_housing) [Regression]{.tema} Modeling with census data
+:::

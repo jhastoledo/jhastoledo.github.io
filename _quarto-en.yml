@@ -5,9 +5,15 @@ project:
     - "en/**/*.qmd"
 website:
   title: "Jhonnes Toledo"
-  description: "Data Scientist | Physicist (M.Sc. in Materials Science). Data Science project portfolio."
+  description: "Data Scientist | M.Sc. in Physics. Data Science project portfolio."
   navbar:
-    left:
+    title: "Jhonnes Toledo <small>Data Scientist</small>"
+    logo: images/favicon.svg
+    logo-alt: ""
+    logo-href: /en/
+    pinned: true
+    collapse-below: lg
+    right:
       - text: Home
         href: en/index.qmd
       - text: About
@@ -18,7 +24,6 @@ website:
         href: en/resume.qmd
       - text: Contact
         href: en/contact.qmd
-    right:
       - icon: github
         href: https://github.com/jhastoledo
         aria-label: GitHub
