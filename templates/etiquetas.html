@@ -1,0 +1,18 @@
+<script>
+// Cada tema de projeto tem sempre a mesma cor, em qualquer página
+(() => {
+  const cores = {
+    "#d2a8ff": ["Machine Learning"],
+    "#ff9bce": ["Deep Learning", "NLP"],
+    "#ffa657": ["Séries temporais", "Time series", "Classificação", "Classification"],
+    "#79c0ff": ["Regressão", "Regression", "Análise de dados", "Data analysis"],
+    "#56d364": ["SQL", "Dados geoespaciais", "Geospatial data"],
+    "#e3b341": ["Negócios", "Business", "Segmentação", "Segmentation"],
+  };
+  for (const etiqueta of document.querySelectorAll(".tema, .quarto-category")) {
+    const nome = etiqueta.textContent.trim();
+    const cor = Object.keys(cores).find((c) => cores[c].includes(nome));
+    if (cor) etiqueta.style.setProperty("--cor", cor);
+  }
+})();
+</script>

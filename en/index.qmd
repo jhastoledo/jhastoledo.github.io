@@ -32,7 +32,11 @@ Brazil]{.local}
 
 ::::: {.conteudo}
 
-[Turning data into decisions]{.chamada}
+:::: {.abertura}
+
+:::: {.texto-abertura}
+
+[Turning data into [decisions]{.realce}]{.chamada}
 
 I hold a **Master's in Physics from UFJF** and a **postgraduate degree in Data Science**, with **13 published projects** ranging from relational SQL models to apps in production.
 Physics taught me the rigor of the scientific method: forming hypotheses, measuring carefully and distrusting results
@@ -46,6 +50,29 @@ I am looking for opportunities as a **Junior Data Scientist** or **Data Analyst*
 [About me](about.qmd)
 [Resume](resume.qmd)
 :::
+
+::::
+
+:::: {.janela}
+[]{.bi .bi-filetype-py aria-hidden="true"}profile.py
+
+```python
+profile = {
+    "name": "Jhonnes Toledo",
+    "education": [
+        "M.Sc. in Physics",
+        "Postgrad in Data Science",
+    ],
+    "languages": ["Python", "SQL"],
+    "projects": 13,
+    "apps": 6,
+}
+
+print("Shall we talk?")
+```
+::::
+
+::::
 
 ## Featured projects
 

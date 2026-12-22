@@ -7,7 +7,7 @@ metric: "43,847"
 metric-label: "Airbnb listings analyzed. The lighter the dot, the higher the nightly price."
 repo: https://github.com/jhastoledo/airbnb_rio
 app: https://airbnb-rio-jhonnes.streamlit.app/
-mapa: images/airbnb-rio.webp
+mapa: images/mapa-airbnb.webp
 mapa-alt: "Dot map of Airbnb listings in Rio de Janeiro, lighter where nightly prices are higher, such as Leblon and Ipanema"
 ---
 
@@ -23,7 +23,7 @@ mapa-alt: "Dot map of Airbnb listings in Rio de Janeiro, lighter where nightly p
 :::
 :::
 
-![Airbnb listings in Rio. The lighter the dot, the higher the nightly price. Data: Inside Airbnb, Sep 22, 2026 (CC BY 4.0).](../../../images/airbnb-rio.webp){.figura fig-alt="Dot map of listings in Rio de Janeiro"}
+![Airbnb listings in Rio. The lighter the dot, the higher the nightly price. Data: Inside Airbnb, Sep 22, 2026 (CC BY 4.0).](../../../images/mapa-airbnb.webp){.figura fig-alt="Dot map of listings in Rio de Janeiro"}
 
 ## Problem
 

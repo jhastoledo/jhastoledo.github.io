@@ -37,7 +37,10 @@ format:
   html:
     theme: [cosmo, styles/tema.scss]
     highlight-style: github-dark
-    include-after-body: templates/idioma.html
+    include-after-body:
+      - templates/idioma.html
+      - templates/etiquetas.html
+    code-copy: false
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
