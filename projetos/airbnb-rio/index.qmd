@@ -7,7 +7,7 @@ metric: "43.847"
 metric-label: "anúncios do Airbnb analisados. Quanto mais claro o ponto, mais cara a diária."
 repo: https://github.com/jhastoledo/airbnb_rio
 app: https://airbnb-rio-jhonnes.streamlit.app/
-mapa: images/airbnb-rio.webp
+mapa: images/mapa-airbnb.webp
 mapa-alt: "Mapa de pontos dos anúncios do Airbnb no Rio de Janeiro, mais claros onde a diária é mais cara, como no Leblon e em Ipanema"
 ---
 
@@ -23,7 +23,7 @@ mapa-alt: "Mapa de pontos dos anúncios do Airbnb no Rio de Janeiro, mais claros
 :::
 :::
 
-![Anúncios do Airbnb no Rio. Quanto mais claro o ponto, mais cara a diária. Dados: Inside Airbnb, 22/09/2026 (CC BY 4.0).](../../images/airbnb-rio.webp){.figura fig-alt="Mapa de pontos dos anúncios no Rio de Janeiro"}
+![Anúncios do Airbnb no Rio. Quanto mais claro o ponto, mais cara a diária. Dados: Inside Airbnb, 22/09/2026 (CC BY 4.0).](../../images/mapa-airbnb.webp){.figura fig-alt="Mapa de pontos dos anúncios no Rio de Janeiro"}
 
 ## Problema
 

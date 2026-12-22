@@ -32,7 +32,11 @@ Região de Juiz de Fora]{.local}
 
 ::::: {.conteudo}
 
-[Transformando dados em decisões]{.chamada}
+:::: {.abertura}
+
+:::: {.texto-abertura}
+
+[Transformando dados em [decisões]{.realce}]{.chamada}
 
 Sou **mestre em Física pela UFJF** e **especialista em Ciência de Dados**, com **13 projetos publicados** que vão do modelo relacional em SQL ao aplicativo em produção.
 Da física trago o rigor do método científico: formular hipóteses, medir com cuidado e desconfiar de resultados bons demais.
@@ -46,6 +50,29 @@ Busco oportunidades como **Cientista de Dados Júnior** ou **Analista de Dados**
 [Sobre mim](sobre.qmd)
 [Currículo](curriculo.qmd)
 :::
+
+::::
+
+:::: {.janela}
+[]{.bi .bi-filetype-py aria-hidden="true"}perfil.py
+
+```python
+perfil = {
+    "nome": "Jhonnes Toledo",
+    "formação": [
+        "Mestrado em Física",
+        "Esp. em Ciência de Dados",
+    ],
+    "linguagens": ["Python", "SQL"],
+    "projetos": 13,
+    "aplicações": 6,
+}
+
+print("Vamos conversar?")
+```
+::::
+
+::::
 
 ## Projetos em destaque
 

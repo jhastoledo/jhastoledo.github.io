@@ -1,11 +1,17 @@
 /*-- scss:defaults --*/
-$fundo:      #121110;
-$superficie: #1b1917;
-$elevado:    #24211e;
-$borda:      #36322d;
-$texto:      #f3efe8;
-$suave:      #b0a99f;
-$destaque:   #d8b98a; // dourado: só nas etiquetas e bordas, nunca em textos
+// Base do GitHub Dark
+$fundo:      #0d1117;
+$superficie: #161b22;
+$elevado:    #1c2330;
+$borda:      #30363d;
+$texto:      #e6edf3;
+$suave:      #9da7b3;
+$verde:   #56d364;
+$azul:    #79c0ff;
+$roxo:    #d2a8ff;
+$rosa:    #ff9bce;
+$laranja: #ffa657;
+$amarelo: #e3b341;
 
 $body-bg: $fundo;
 $body-color: $texto;
@@ -35,11 +41,26 @@ $headings-font-weight: 700;
 
 $margem: clamp(1.25rem, 4vw, 4rem);
 
+// --a: destaque; --b: par do degradê; --botao: botão principal
+:root { --a: #{$roxo}; --b: #{$laranja}; --botao: #238636; --botao-hover: #2ea043; }
+
+// Cada cartão de projeto com a sua cor
+.card-projeto {
+  &:nth-child(6n+2) { --a: #{$laranja}; }
+  &:nth-child(6n+3) { --a: #{$rosa}; }
+  &:nth-child(6n+4) { --a: #{$verde}; }
+  &:nth-child(6n+5) { --a: #{$amarelo}; }
+  &:nth-child(6n) { --a: #{$azul}; }
+}
+
+// Luz suave no topo da página
+body { background: radial-gradient(60rem 34rem at 78% -8rem, color-mix(in srgb, var(--b) 15%, transparent), transparent 70%), radial-gradient(50rem 32rem at 12% -6rem, color-mix(in srgb, var(--a) 17%, transparent), transparent 70%), $fundo; background-repeat: no-repeat; }
+
 body { line-height: 1.65; }
 h1, h2, h3, h4 { letter-spacing: -.02em; font-weight: 700; }
 main h2, main .h2 { border-bottom: 0; padding-bottom: 0; margin: 0 0 1.25rem; font-size: 1.6rem; }
 main section.level2 { margin-top: 3.25rem; }
-a:focus-visible, button:focus-visible { outline: 2px solid $destaque; outline-offset: 3px; border-radius: 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--a); outline-offset: 3px; border-radius: 4px; }
 
 // ---------- Cabeçalho ----------
 #quarto-header .navbar {
@@ -52,7 +73,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid $destaque; outline-of
 .navbar .navbar-nav { align-items: center; gap: .15rem; }
 .navbar .nav-link { font-size: .97rem; font-weight: 500; padding: .5rem .8rem; color: $suave; &:hover { color: $texto; } }
 .navbar .navbar-nav:first-child .nav-item:first-child .nav-link { padding-left: 0; }
-.navbar .nav-link.active { color: $texto; box-shadow: inset 0 -2px 0 $destaque; }
+.navbar .nav-link.active { color: $texto; box-shadow: inset 0 -2px 0 var(--a); }
 .navbar .navbar-toggler { border: 1px solid $borda; border-radius: 10px; padding: .5rem .65rem; margin: 0; color: $texto; &:focus { box-shadow: none; } }
 
 // ---------- Rodapé ----------
@@ -71,10 +92,10 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   top: 6.5rem;
   text-align: left;
   p { margin: 0; }
-  .foto { width: 220px; height: 220px; object-fit: cover; border-radius: 20px; display: block; }
+  .foto { width: 220px; height: 220px; object-fit: cover; border-radius: 20px; display: block; border: 3px solid transparent; background: linear-gradient(135deg, var(--a), var(--b)) border-box; }
   figure { margin: 0; }
   h1 { font-size: 2rem; font-weight: 800; margin: 1.5rem 0 .35rem; }
-  .cargo { color: $texto; font-weight: 500; font-size: 1.05rem; }
+  .cargo { color: var(--a); font-weight: 500; font-size: 1.05rem; }
   .cargo { display: block; line-height: 1.5; }
   .local { display: block; position: relative; padding-left: 1.6rem; color: $suave; font-size: .94rem; line-height: 1.5; margin-top: .9rem; .bi { position: absolute; left: 0; } }
 }
@@ -83,18 +104,33 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   padding-top: 1.1rem;
   border-top: 1px solid $borda;
   a { display: block; padding: .4rem 0; font-size: .94rem; color: $texto; &:hover { color: #fff; } }
-  .bi { color: $suave; margin-right: .5rem; }
+  .bi { color: var(--a); margin-right: .5rem; }
 }
 
-.conteudo > p { max-width: 46rem; font-size: 1.08rem; color: $suave; strong { color: $texto; font-weight: 600; } }
-.conteudo > p:first-child { max-width: none; margin-bottom: 1.25rem; }
+.texto-abertura > p { max-width: 46rem; font-size: 1.08rem; color: $suave; strong { color: $texto; font-weight: 600; } }
+.texto-abertura > p:first-child { max-width: none; margin-bottom: 1.25rem; }
 .chamada {
   display: block;
-  font: 800 clamp(2.1rem, 4.6vw, 3.9rem)/1.06 $headings-font-family;
+  font: 800 clamp(2.3rem, 4.1vw, 3.7rem)/1.06 $headings-font-family;
   letter-spacing: -.035em;
   color: $texto;
   text-wrap: balance;
 }
+
+.realce { background: linear-gradient(90deg, var(--a), var(--b)); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.abertura { display: grid; gap: 2.5rem; align-items: center; }
+.janela {
+  display: none;
+  border: 1px solid $borda;
+  border-radius: 12px;
+  overflow: hidden;
+  background: $superficie;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+  > p { margin: 0; padding: .65rem 1rem; border-bottom: 1px solid $borda; color: $suave; font: 500 .84rem $font-family-monospace; .bi { color: var(--a); margin-right: .5rem; } }
+  div.sourceCode { margin: 0; padding: 1.1rem 1.2rem; background: transparent; border: 0; }
+  pre.sourceCode { margin: 0; padding: 0; background: transparent; font-size: .86rem; line-height: 1.75; }
+}
+@media (min-width: 1280px) { .abertura { grid-template-columns: minmax(0, 1fr) 21.5rem; } .janela { display: block; } }
 
 // ---------- Botões ----------
 .cta { margin: 1.75rem 0; }
@@ -111,25 +147,24 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   font-weight: 500;
   transition: background-color .15s, border-color .15s;
   &:hover { background: $elevado; border-color: $suave; }
-  &.primary { background: $texto; border-color: $texto; color: $fundo; font-weight: 600; &:hover { background: #fff; } }
+  &.primary { background: var(--botao); border-color: rgba(255, 255, 255, .12); color: #fff; font-weight: 600; &:hover { background: var(--botao-hover); } }
 }
 
 // ---------- Tema de cada projeto ----------
 .temas { display: flex; flex-wrap: wrap; gap: .45rem; }
 .tema, #title-block-header .quarto-categories .quarto-category {
   display: inline-block;
-  padding: .3rem .75rem;
-  border: 0;
-  border-radius: 7px;
-  background: $destaque;
-  color: $fundo;
+  padding: .28rem .8rem;
+  border: 1px solid color-mix(in srgb, var(--cor, #{$roxo}) 45%, transparent);
+  border-radius: 2em;
+  background: color-mix(in srgb, var(--cor, #{$roxo}) 18%, transparent);
+  color: var(--cor, #{$roxo});
   font-size: .86rem;
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.35;
   opacity: 1;
   text-transform: none;
 }
-.temas .tema + .tema, #title-block-header .quarto-categories .quarto-category + .quarto-category, .mais-projetos .tema { background: transparent; box-shadow: inset 0 0 0 1px $destaque; color: $texto; }
 #title-block-header .quarto-categories { gap: .45rem; margin: .9rem 0; }
 
 // ---------- Cartões ----------
@@ -142,8 +177,8 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   background: $superficie;
   border: 1px solid $borda;
   border-radius: 16px;
-  transition: background-color .15s, border-color .15s;
-  &:hover { background: $elevado; border-color: $destaque; }
+  transition: background-color .2s, border-color .2s, transform .2s, box-shadow .2s;
+  &:hover { background: $elevado; border-color: var(--a); transform: translateY(-3px); box-shadow: 0 14px 40px color-mix(in srgb, var(--a) 14%, transparent); }
   h3 { font-size: 1.28rem; line-height: 1.3; margin: 1.15rem 0 .5rem; }
   a.titulo { font-weight: 700; color: $texto; &::after { content: ""; position: absolute; inset: 0; } }
   p { color: $suave; font-size: .97rem; margin-bottom: 1.5rem; }
@@ -159,7 +194,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   .mapa { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 100% 50%; }
   h3 { font-size: 1.6rem; }
 }
-@media (min-width: 900px) {
+@media (min-width: 1200px) {
   .com-mapa { flex-direction: row-reverse; .texto { flex: 0 0 42%; padding: 2rem; } .mapa { flex: 1; width: 0; min-height: 100%; aspect-ratio: auto; } }
 }
 .barras { display: grid; gap: .5rem; margin-top: 1rem; }
@@ -172,8 +207,8 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   font-size: .84rem;
   span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
   i { display: block; }
-  b { display: block; height: 8px; border-radius: 0 4px 4px 0; background: #5b544b; }
-  &:first-child { color: $texto; b { background: $texto; } }
+  b { display: block; height: 8px; border-radius: 0 4px 4px 0; background: #484f58; }
+  &:first-child { color: $texto; b { background: linear-gradient(90deg, color-mix(in srgb, var(--a) 65%, #000), var(--a)); } }
 }
 .acessos {
   position: relative; // acima da área clicável do cartão
@@ -181,8 +216,9 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   display: flex;
   gap: .6rem;
   margin-top: 1.4rem;
-  a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .3rem .9rem; border: 1px solid $borda; border-radius: 9px; font-size: .92rem; font-weight: 500; color: $texto; &:hover { border-color: $destaque; } }
+  a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .3rem .9rem; border: 1px solid $borda; border-radius: 9px; font-size: .92rem; font-weight: 500; color: $texto; &:hover { border-color: var(--a); } }
 }
+.metrica strong { color: var(--a); }
 .metrica {
   margin-top: auto;
   padding-top: 1.1rem;
@@ -206,6 +242,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
 }
 
 // ---------- Página de projeto ----------
+.numeros strong { color: var(--a) !important; }
 .numeros {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -232,7 +269,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   h3 { font-size: 1.1rem; line-height: 1.4; margin: 0; }
   section p { margin: .15rem 0 0; }
   .periodo { color: $suave; font-size: .92rem; }
-  .onde { color: $texto; font-size: .95rem; }
+  .onde { display: inline-flex; align-items: baseline; gap: .5rem; margin: .1rem 0 .25rem; color: var(--a); font-size: 1.02rem; font-weight: 600; &::before { font: 400 .95em "bootstrap-icons"; content: "\f62e"; } }
   p { color: $suave; }
   p strong { color: $texto; }
 }
@@ -247,15 +284,15 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
 }
 .skills {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-  gap: 1.75rem 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem;
   p { margin: 0; }
   h4 { margin: 0 0 .5rem; font-size: 1rem; }
 }
 .certificados ul { list-style: none; padding: 0; }
 .certificados li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; padding: .7rem 0; border-top: 1px solid $borda; strong { font-weight: 500; } }
 .carga { margin-left: auto; color: $suave; white-space: nowrap; }
-.credencial { font-size: .92rem; font-weight: 500; }
+.credencial { color: var(--a); font-size: .92rem; font-weight: 500; }
 .figura { border: 1px solid $borda; border-radius: 16px; }
 figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size: .88rem; margin-top: .6rem; } }
 
@@ -271,7 +308,7 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
   .navbar .navbar-nav { flex-flow: row wrap; padding-block: .75rem; }
   .navbar .nav-item { flex: 1 0 100%; &.compact, &:last-child { flex: 0 0 auto; padding-right: 1.25rem; } }
   .navbar .nav-item .nav-link { padding: .75rem 0 !important; font-size: 1.05rem; }
-  .navbar .nav-link.active { box-shadow: none; color: $texto; font-weight: 600; }
+  .navbar .nav-link.active { box-shadow: none; color: var(--a); font-weight: 600; }
   .inicio { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; padding-top: 0; }
   .perfil { position: static; }
 }
@@ -291,6 +328,15 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-// Links em texto corrido: claros, com sublinhado dourado
-main p > a:not([class]), .ver-todos, .credencial { text-decoration: underline; text-decoration-color: $destaque; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+// Links em texto corrido: claros, com sublinhado na cor de destaque
+main p > a:not([class]), .ver-todos, .credencial { text-decoration: underline; text-decoration-color: var(--a); text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .cta a, .contatos a { text-decoration: none !important; }
+
+// Cada grupo de competências com a sua cor
+.tag { border: 1px solid $borda; }
+.skills > * {
+  padding: 1.1rem 1.2rem; background: $superficie; border: 1px solid $borda; border-top: 2px solid var(--cor); border-radius: 12px;
+  h4 { color: var(--cor); }
+  &:nth-child(6n+1) { --cor: #{$verde}; } &:nth-child(6n+2) { --cor: #{$roxo}; } &:nth-child(6n+3) { --cor: #{$rosa}; }
+  &:nth-child(6n+4) { --cor: #{$laranja}; } &:nth-child(6n+5) { --cor: #{$azul}; } &:nth-child(6n) { --cor: #{$amarelo}; }
+}
