@@ -12,7 +12,6 @@ $roxo:    #d2a8ff;
 $rosa:    #ff9bce;
 $laranja: #ffa657;
 $amarelo: #e3b341;
-$tema: 1;
 
 $body-bg: $fundo;
 $body-color: $texto;
@@ -43,11 +42,16 @@ $headings-font-weight: 700;
 $margem: clamp(1.25rem, 4vw, 4rem);
 
 // --a: destaque; --b: par do degradê; --botao: botão principal
-@if $tema == 1 { :root { --a: #{$verde}; --b: #{$azul}; --botao: #238636; --botao-hover: #2ea043; } }
-@if $tema == 2 { :root { --a: #{$roxo}; --b: #{$rosa}; --botao: #8250df; --botao-hover: #9a6cf0; } }
-@if $tema == 3 { :root { --a: #{$roxo}; --b: #{$laranja}; --botao: #238636; --botao-hover: #2ea043; }
-  .card-projeto:nth-child(6n+2) { --a: #{$laranja}; } .card-projeto:nth-child(6n+3) { --a: #{$rosa}; } .card-projeto:nth-child(6n+4) { --a: #{$verde}; }
-  .card-projeto:nth-child(6n+5) { --a: #{$amarelo}; } .card-projeto:nth-child(6n) { --a: #{$azul}; } }
+:root { --a: #{$roxo}; --b: #{$laranja}; --botao: #238636; --botao-hover: #2ea043; }
+
+// Cada cartão de projeto com a sua cor
+.card-projeto {
+  &:nth-child(6n+2) { --a: #{$laranja}; }
+  &:nth-child(6n+3) { --a: #{$rosa}; }
+  &:nth-child(6n+4) { --a: #{$verde}; }
+  &:nth-child(6n+5) { --a: #{$amarelo}; }
+  &:nth-child(6n) { --a: #{$azul}; }
+}
 
 // Luz suave no topo da página
 body { background: radial-gradient(60rem 34rem at 78% -8rem, color-mix(in srgb, var(--b) 15%, transparent), transparent 70%), radial-gradient(50rem 32rem at 12% -6rem, color-mix(in srgb, var(--a) 17%, transparent), transparent 70%), $fundo; background-repeat: no-repeat; }
@@ -324,7 +328,7 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-// Links em texto corrido: claros, com sublinhado dourado
+// Links em texto corrido: claros, com sublinhado na cor de destaque
 main p > a:not([class]), .ver-todos, .credencial { text-decoration: underline; text-decoration-color: var(--a); text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .cta a, .contatos a { text-decoration: none !important; }
 
