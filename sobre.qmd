@@ -109,12 +109,12 @@ Trabalho de conclusão: Técnica ESPI aplicada à detecção de micromovimentos.
 Todos pela Hashtag Treinamentos.
 
 ::: {.certificados}
-- **Ciência de Dados Impressionador** [272 h, 2026]{.carga}
+- **Ciência de Dados Impressionador** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/cienjhon1782414664228defcc3e0){.credencial} [272 h, 2026]{.carga}
 - **Power BI Impressionador** [118 h, 2026]{.carga}
 - **SQL Impressionador (SQL Server e MySQL)** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/sql-jhon1792860160480dcf6752d){.credencial} [92 h, 2026]{.carga}
-- **Claude Impressionador** [11 h, 2026]{.carga}
-- **Git e GitHub** [5 h, 2026]{.carga}
-- **Algoritmos e Lógica de Programação** [2 h, 2026]{.carga}
+- **Claude Impressionador** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/comejhon17835434363841463a611){.credencial} [11 h, 2026]{.carga}
+- **Git e GitHub** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/git-jhon1782414571847579a43bc){.credencial} [5 h, 2026]{.carga}
+- **Algoritmos e Lógica de Programação** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/algojhon1782414619421e7edb490){.credencial} [2 h, 2026]{.carga}
 :::
 
 ## O que busco

@@ -287,6 +287,7 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
   .numeros { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding: 1.25rem; }
   .etapa { grid-template-columns: minmax(0, 1fr); row-gap: .2rem; > *, > p:first-child { grid-column: 1; grid-row: auto; } }
   .cta a { flex: 1 1 auto; justify-content: center; }
+  .certificados li strong { flex-basis: 100%; }
   .pdf-embed { display: none; } // celulares não exibem PDF embutido; ficam os botões
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
