@@ -109,12 +109,12 @@ Final project: ESPI technique applied to the detection of micromovements.
 All from Hashtag Treinamentos (Brazil).
 
 ::: {.certificados}
-- **Data Science (Ciência de Dados Impressionador)** [272 h, 2026]{.carga}
+- **Data Science (Ciência de Dados Impressionador)** [View credential](https://portal.hashtagtreinamentos.com/certificate/verify/cienjhon1782414664228defcc3e0){.credencial} [272 h, 2026]{.carga}
 - **Power BI Impressionador** [118 h, 2026]{.carga}
 - **SQL Impressionador (SQL Server and MySQL)** [View credential](https://portal.hashtagtreinamentos.com/certificate/verify/sql-jhon1792860160480dcf6752d){.credencial} [92 h, 2026]{.carga}
-- **Claude Impressionador** [11 h, 2026]{.carga}
-- **Git and GitHub** [5 h, 2026]{.carga}
-- **Algorithms and Programming Logic** [2 h, 2026]{.carga}
+- **Claude Impressionador** [View credential](https://portal.hashtagtreinamentos.com/certificate/verify/comejhon17835434363841463a611){.credencial} [11 h, 2026]{.carga}
+- **Git and GitHub** [View credential](https://portal.hashtagtreinamentos.com/certificate/verify/git-jhon1782414571847579a43bc){.credencial} [5 h, 2026]{.carga}
+- **Algorithms and Programming Logic** [View credential](https://portal.hashtagtreinamentos.com/certificate/verify/algojhon1782414619421e7edb490){.credencial} [2 h, 2026]{.carga}
 :::
 
 ## What I am looking for
