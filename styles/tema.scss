@@ -5,16 +5,15 @@ $elevado:    #24211e;
 $borda:      #36322d;
 $texto:      #f3efe8;
 $suave:      #b0a99f;
-$cobre:      #d08f6c; // segunda cor: outra etiqueta de cada projeto
-$destaque:   #d8b98a; // única cor de destaque: etiquetas, links e cargo
+$destaque:   #d8b98a; // dourado: só nas etiquetas e bordas, nunca em textos
 
 $body-bg: $fundo;
 $body-color: $texto;
 $body-secondary-color: $suave;
-$link-color: $destaque;
-$link-hover-color: lighten($destaque, 12%);
+$link-color: $texto;
+$link-hover-color: #fff;
 $link-decoration: none;
-$primary: $destaque;
+$primary: $texto;
 $border-color: $borda;
 $hr-border-color: $borda;
 
@@ -24,7 +23,7 @@ $navbar-hl: $texto;
 $footer-bg: $fundo;
 $footer-fg: $suave;
 
-$code-color: $destaque;
+$code-color: $texto;
 $code-block-bg: $superficie;
 
 $font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -75,7 +74,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   .foto { width: 220px; height: 220px; object-fit: cover; border-radius: 20px; display: block; }
   figure { margin: 0; }
   h1 { font-size: 2rem; font-weight: 800; margin: 1.5rem 0 .35rem; }
-  .cargo { color: $destaque; font-weight: 500; font-size: 1.05rem; }
+  .cargo { color: $texto; font-weight: 500; font-size: 1.05rem; }
   .cargo { display: block; line-height: 1.5; }
   .local { display: block; position: relative; padding-left: 1.6rem; color: $suave; font-size: .94rem; line-height: 1.5; margin-top: .9rem; .bi { position: absolute; left: 0; } }
 }
@@ -83,7 +82,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   margin-top: 1.5rem;
   padding-top: 1.1rem;
   border-top: 1px solid $borda;
-  a { display: block; padding: .4rem 0; font-size: .94rem; color: $texto; &:hover { color: $destaque; } }
+  a { display: block; padding: .4rem 0; font-size: .94rem; color: $texto; &:hover { color: #fff; } }
   .bi { color: $suave; margin-right: .5rem; }
 }
 
@@ -130,7 +129,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   opacity: 1;
   text-transform: none;
 }
-.temas .tema + .tema, #title-block-header .quarto-categories .quarto-category + .quarto-category { background: $cobre; }
+.temas .tema + .tema, #title-block-header .quarto-categories .quarto-category + .quarto-category, .mais-projetos .tema { background: transparent; box-shadow: inset 0 0 0 1px $destaque; color: $texto; }
 #title-block-header .quarto-categories { gap: .45rem; margin: .9rem 0; }
 
 // ---------- Cartões ----------
@@ -174,7 +173,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
   i { display: block; }
   b { display: block; height: 8px; border-radius: 0 4px 4px 0; background: #5b544b; }
-  &:first-child { color: $texto; b { background: $destaque; } }
+  &:first-child { color: $texto; b { background: $texto; } }
 }
 .acessos {
   position: relative; // acima da área clicável do cartão
@@ -182,7 +181,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   display: flex;
   gap: .6rem;
   margin-top: 1.4rem;
-  a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .3rem .9rem; border: 1px solid $borda; border-radius: 9px; font-size: .92rem; font-weight: 500; color: $texto; &:hover { border-color: $destaque; color: $destaque; } }
+  a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .3rem .9rem; border: 1px solid $borda; border-radius: 9px; font-size: .92rem; font-weight: 500; color: $texto; &:hover { border-color: $destaque; } }
 }
 .metrica {
   margin-top: auto;
@@ -203,7 +202,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   padding: 1.1rem 0;
   border-top: 1px solid $borda;
   color: $suave;
-  a { font-weight: 600; color: $texto; &:hover { color: $destaque; } }
+  a { font-weight: 600; color: $texto; &:hover { color: #fff; } }
 }
 
 // ---------- Página de projeto ----------
@@ -233,7 +232,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   h3 { font-size: 1.1rem; line-height: 1.4; margin: 0; }
   section p { margin: .15rem 0 0; }
   .periodo { color: $suave; font-size: .92rem; }
-  .onde { color: $destaque; font-size: .95rem; }
+  .onde { color: $texto; font-size: .95rem; }
   p { color: $suave; }
   p strong { color: $texto; }
 }
@@ -272,7 +271,7 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
   .navbar .navbar-nav { flex-flow: row wrap; padding-block: .75rem; }
   .navbar .nav-item { flex: 1 0 100%; &.compact, &:last-child { flex: 0 0 auto; padding-right: 1.25rem; } }
   .navbar .nav-item .nav-link { padding: .75rem 0 !important; font-size: 1.05rem; }
-  .navbar .nav-link.active { box-shadow: none; color: $destaque; }
+  .navbar .nav-link.active { box-shadow: none; color: $texto; font-weight: 600; }
   .inicio { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; padding-top: 0; }
   .perfil { position: static; }
 }
@@ -291,3 +290,7 @@ figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size:
   .pdf-embed { display: none; } // celulares não exibem PDF embutido; ficam os botões
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+// Links em texto corrido: claros, com sublinhado dourado
+main p > a:not([class]), .ver-todos, .credencial { text-decoration: underline; text-decoration-color: $destaque; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.cta a, .contatos a { text-decoration: none !important; }
