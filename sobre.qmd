@@ -111,7 +111,7 @@ Todos pela Hashtag Treinamentos.
 ::: {.certificados}
 - **Ciência de Dados Impressionador** [272 h, 2026]{.carga}
 - **Power BI Impressionador** [118 h, 2026]{.carga}
-- **SQL Impressionador (SQL Server e MySQL)** [92 h, 2026]{.carga}
+- **SQL Impressionador (SQL Server e MySQL)** [Ver credencial](https://portal.hashtagtreinamentos.com/certificate/verify/sql-jhon1792860160480dcf6752d){.credencial} [92 h, 2026]{.carga}
 - **Claude Impressionador** [11 h, 2026]{.carga}
 - **Git e GitHub** [5 h, 2026]{.carga}
 - **Algoritmos e Lógica de Programação** [2 h, 2026]{.carga}

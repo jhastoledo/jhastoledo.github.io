@@ -1,0 +1,49 @@
+---
+title: "What is a night in Rio worth?"
+description: "A model that estimates the nightly price of a new Airbnb listing in Rio de Janeiro from its registration data: size, location, type and amenities."
+categories: [Regression, Machine Learning]
+order: 1
+metric: "43,847"
+metric-label: "Airbnb listings analyzed. The lighter the dot, the higher the nightly price."
+repo: https://github.com/jhastoledo/airbnb_rio
+app: https://airbnb-rio-jhonnes.streamlit.app/
+mapa: images/airbnb-rio.webp
+mapa-alt: "Dot map of Airbnb listings in Rio de Janeiro, lighter where nightly prices are higher, such as Leblon and Ipanema"
+---
+
+::: {.numeros}
+::: {}
+**27%** typical error on the test set, versus 44% for a median guess
+:::
+::: {}
+**43,847** listings in Rio de Janeiro
+:::
+::: {}
+**2x** more expensive in Leblon than downtown, for the same property
+:::
+:::
+
+![Airbnb listings in Rio. The lighter the dot, the higher the nightly price. Data: Inside Airbnb, Sep 22, 2026 (CC BY 4.0).](../../../images/airbnb-rio.webp){.figura fig-alt="Dot map of listings in Rio de Janeiro"}
+
+## Problem
+
+First-time hosts have no history to know how much to charge. The model answers what listings with the same characteristics usually charge, using only registration data, without reviews, occupancy or revenue.
+
+## Approach
+
+Exploration of the 90 original columns, engineered features such as distance to the shoreline and 96 amenities, and a comparison of 5 models using cross-validation grouped by host, so the model cannot recognize listings from the same owner. LightGBM was tuned with Optuna and evaluated only once on the test set.
+
+## Technologies
+
+[Python]{.tag} [scikit-learn]{.tag} [LightGBM]{.tag} [Optuna]{.tag} [SHAP]{.tag} [K-Means]{.tag} [Streamlit]{.tag}
+
+## Results
+
+On the test set, **half of the predictions are off by less than 27%**, with an R² of 0.52. Size and location dominate the price, and being on the beachfront is worth up to +30%, an effect that fades between 500 m and 1 km from the shore. The project also shows where the model fails: blocking prices, set unrealistically high by hosts who do not want to rent, make up 4% of the test set and 38% of the squared error.
+
+::: {.cta}
+[Open the app](https://airbnb-rio-jhonnes.streamlit.app/){.primary}
+[View code on GitHub](https://github.com/jhastoledo/airbnb_rio)
+[Read the report (Portuguese)](https://jhastoledo.github.io/airbnb_rio/reports/relatorio_final.html)
+[Back to projects](../../projects.qmd)
+:::

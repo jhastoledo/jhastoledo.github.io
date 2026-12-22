@@ -2,9 +2,14 @@
 title: "Previsão de vendas Rossmann"
 description: "Previsão de vendas diárias de 1.115 lojas a 6 semanas: modelos estatísticos clássicos vs. um modelo global de machine learning."
 categories: [Séries temporais, Machine Learning]
-order: 1
-metric: "9,7%"
-metric-label: "erro percentual médio (MAPE) no teste"
+order: 2
+metric: "+38,8%"
+metric-label: "de vendas em dias de promoção, o principal fator"
+repo: https://github.com/jhastoledo/rossmann_forecast
+app: https://rossmannforecast-mjpv8pupftrelfitrrm44n.streamlit.app/
+barras:
+  - {nome: "Com promoção", largura: 100.0, valor: "138,8"}
+  - {nome: "Sem promoção", largura: 72.0, valor: "100"}
 ---
 
 ::: {.numeros}

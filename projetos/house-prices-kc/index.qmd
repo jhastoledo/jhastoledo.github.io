@@ -2,9 +2,15 @@
 title: "Preço de imóveis em King County"
 description: "Predição do preço de 21.613 casas na região de Seattle, com análise geográfica (GeoPandas + Folium) e otimização com Ray Tune."
 categories: [Regressão, Dados geoespaciais]
-order: 5
+order: 6
 metric: "11,5%"
-metric-label: "de erro médio (MAPE), contra 43,8% do baseline"
+metric-label: "de erro médio (MAPE)"
+repo: https://github.com/jhastoledo/house_prices_kc
+app: https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador
+barras:
+  - {nome: "XGBoost", largura: 26.3, valor: "11,5%"}
+  - {nome: "Reg. linear", largura: 45.4, valor: "19,9%"}
+  - {nome: "Baseline", largura: 100.0, valor: "43,8%"}
 ---
 
 ::: {.numeros}

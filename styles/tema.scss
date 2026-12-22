@@ -1,10 +1,11 @@
 /*-- scss:defaults --*/
-$fundo:      #0e0f11;
-$superficie: #17191c;
-$elevado:    #202327;
-$borda:      #2e3237;
-$texto:      #f1efec;
-$suave:      #aba9a5;
+$fundo:      #121110;
+$superficie: #1b1917;
+$elevado:    #24211e;
+$borda:      #36322d;
+$texto:      #f3efe8;
+$suave:      #b0a99f;
+$cobre:      #d08f6c; // segunda cor: outra etiqueta de cada projeto
 $destaque:   #d8b98a; // única cor de destaque: etiquetas, links e cargo
 
 $body-bg: $fundo;
@@ -129,6 +130,7 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   opacity: 1;
   text-transform: none;
 }
+.temas .tema + .tema, #title-block-header .quarto-categories .quarto-category + .quarto-category { background: $cobre; }
 #title-block-header .quarto-categories { gap: .45rem; margin: .9rem 0; }
 
 // ---------- Cartões ----------
@@ -144,13 +146,44 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   transition: background-color .15s, border-color .15s;
   &:hover { background: $elevado; border-color: $destaque; }
   h3 { font-size: 1.28rem; line-height: 1.3; margin: 1.15rem 0 .5rem; }
-  h3 a { font-weight: 700; color: $texto; &::after { content: ""; position: absolute; inset: 0; } }
+  a.titulo { font-weight: 700; color: $texto; &::after { content: ""; position: absolute; inset: 0; } }
   p { color: $suave; font-size: .97rem; margin-bottom: 1.5rem; }
+  .texto { display: flex; flex-direction: column; flex: 1; }
 }
-@media (min-width: 1100px) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-// Destaques do início: três colunas, ou duas com o terceiro ocupando a linha
-@media (min-width: 640px) { .inicio .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); .card-projeto:last-child { grid-column: 1 / -1; } } }
-@media (min-width: 1360px) { .inicio .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); .card-projeto:last-child { grid-column: auto; } } }
+// O primeiro projeto traz o mapa e ocupa a linha inteira
+@media (min-width: 640px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); .com-mapa { grid-column: 1 / -1; } } }
+@media (min-width: 1100px) { .projetos-todos .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.com-mapa {
+  padding: 0;
+  overflow: hidden;
+  .texto { padding: 1.5rem; }
+  .mapa { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 100% 50%; }
+  h3 { font-size: 1.6rem; }
+}
+@media (min-width: 900px) {
+  .com-mapa { flex-direction: row-reverse; .texto { flex: 0 0 42%; padding: 2rem; } .mapa { flex: 1; width: 0; min-height: 100%; aspect-ratio: auto; } }
+}
+.barras { display: grid; gap: .5rem; margin-top: 1rem; }
+.barra {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr) 3.1rem;
+  gap: .6rem;
+  align-items: center;
+  color: $suave;
+  font-size: .84rem;
+  span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  i { display: block; }
+  b { display: block; height: 8px; border-radius: 0 4px 4px 0; background: #5b544b; }
+  &:first-child { color: $texto; b { background: $destaque; } }
+}
+.acessos {
+  position: relative; // acima da área clicável do cartão
+  z-index: 1;
+  display: flex;
+  gap: .6rem;
+  margin-top: 1.4rem;
+  a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .3rem .9rem; border: 1px solid $borda; border-radius: 9px; font-size: .92rem; font-weight: 500; color: $texto; &:hover { border-color: $destaque; color: $destaque; } }
+}
 .metrica {
   margin-top: auto;
   padding-top: 1.1rem;
@@ -221,8 +254,11 @@ footer.footer .nav-footer { border-top: 1px solid $borda; padding-inline: $marge
   h4 { margin: 0 0 .5rem; font-size: 1rem; }
 }
 .certificados ul { list-style: none; padding: 0; }
-.certificados li { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-top: 1px solid $borda; strong { font-weight: 500; } }
-.carga { color: $suave; white-space: nowrap; }
+.certificados li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; padding: .7rem 0; border-top: 1px solid $borda; strong { font-weight: 500; } }
+.carga { margin-left: auto; color: $suave; white-space: nowrap; }
+.credencial { font-size: .92rem; font-weight: 500; }
+.figura { border: 1px solid $borda; border-radius: 16px; }
+figure:has(.figura) { margin: 1.5rem 0 0; figcaption { color: $suave; font-size: .88rem; margin-top: .6rem; } }
 
 .quarto-title .title { font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; }
 .quarto-title-block .description { color: $suave; font-size: 1.08rem; }

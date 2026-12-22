@@ -2,9 +2,14 @@
 title: "Rossmann Sales Forecasting"
 description: "Daily sales forecasting for 1,115 stores, 6 weeks ahead: classical statistical models vs. a single global machine learning model."
 categories: [Time series, Machine Learning]
-order: 1
-metric: "9.7%"
-metric-label: "mean percentage error (MAPE) on the test set"
+order: 2
+metric: "+38.8%"
+metric-label: "in sales on promotion days, the main driver"
+repo: https://github.com/jhastoledo/rossmann_forecast
+app: https://rossmannforecast-mjpv8pupftrelfitrrm44n.streamlit.app/
+barras:
+  - {nome: "With promotion", largura: 100.0, valor: "138.8"}
+  - {nome: "Without", largura: 72.0, valor: "100"}
 ---
 
 ::: {.numeros}

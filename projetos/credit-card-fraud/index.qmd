@@ -2,9 +2,14 @@
 title: "Detecção de fraude em cartões"
 description: "Classificação de transações fraudulentas reais sob desbalanceamento extremo, no benchmark clássico da ULB."
 categories: [Classificação, Machine Learning]
-order: 4
+order: 5
 metric: "81%"
-metric-label: "das fraudes detectadas, com 95% de precisão"
+metric-label: "das fraudes detectadas, com 4 alarmes falsos"
+repo: https://github.com/jhastoledo/credit_card_fraud
+app: https://creditcardfraud-cmcvsav6capkwmbjkeuthe.streamlit.app/
+barras:
+  - {nome: "Detecção", largura: 81.1, valor: "81%"}
+  - {nome: "Precisão", largura: 95.1, valor: "95%"}
 ---
 
 ::: {.numeros}

@@ -31,7 +31,7 @@ Cada `push` na branch `main` dispara o workflow `.github/workflows/publish.yml`,
 ## Adicionar um projeto
 
 1. Copie uma pasta de `projetos/` (e a equivalente em `en/projects/`) com um novo nome.
-2. Edite título, descrição, categorias, `order`, `metric` e `metric-label` (número em destaque no cartão) e o texto.
+2. Edite título, descrição, categorias, `order`, `metric` e `metric-label` (número em destaque no cartão), `repo`, `app`, `barras` (minigráfico; `largura` é a porcentagem da barra) e o texto.
 3. Também é possível usar um notebook: salve `index.ipynb` na pasta, com o cabeçalho YAML na primeira célula (tipo *Raw*).
 
 ## Pendências de conteúdo

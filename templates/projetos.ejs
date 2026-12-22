@@ -1,13 +1,23 @@
 ```{=html}
 <div class="cards list">
 <% for (const item of items) { %>
-<article class="card-projeto" <%= metadataAttrs(item) %>>
+<article class="card-projeto<%= item.mapa ? " com-mapa" : "" %>" <%= metadataAttrs(item) %>>
+<% if (item.mapa) { %><img class="mapa" src="/<%= item.mapa %>" alt="<%= item["mapa-alt"] %>" width="1600" height="842"><% } %>
+<div class="texto">
 <div class="temas">
 <% for (const c of item.categories || []) { %><span class="tema"><%= c %></span><% } %>
 </div>
-<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<h3 class="no-anchor"><a class="titulo" href="<%- item.path %>"><%= item.title %></a></h3>
 <p><%= item.description %></p>
-<% if (item.metric) { %><div class="metrica"><strong><%= item.metric %></strong><span><%= item["metric-label"] %></span></div><% } %>
+<div class="metrica"><strong><%= item.metric %></strong><span><%= item["metric-label"] %></span></div>
+<% if (item.barras) { %><div class="barras">
+<% for (const b of item.barras) { %><div class="barra"><span><%= b.nome %></span><i><b style="width:<%= b.largura %>%"></b></i><span><%= b.valor %></span></div>
+<% } %></div><% } %>
+<div class="acessos">
+<a href="<%= item.repo %>" target="_blank" rel="noopener" aria-label="GitHub: <%= item.title %>"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+<% if (item.app) { %><a href="<%= item.app %>" target="_blank" rel="noopener" aria-label="App: <%= item.title %>"><i class="bi bi-window" aria-hidden="true"></i> App</a><% } %>
+</div>
+</div>
 </article>
 <% } %>
 </div>

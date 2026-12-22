@@ -9,8 +9,10 @@ listing:
   sort: "order"
 ---
 
+:::: {.projetos-todos}
 ::: {#lista}
 :::
+::::
 
 ## Mais projetos
 
