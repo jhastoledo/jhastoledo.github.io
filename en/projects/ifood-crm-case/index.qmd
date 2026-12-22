@@ -2,9 +2,14 @@
 title: "iFood Case: CRM Campaign Optimizer"
 description: "iFood data analyst case: customer analysis and optimization of a CRM marketing campaign."
 categories: [Business, Machine Learning]
-order: 6
+order: 7
 metric: "90%"
 metric-label: "of the maximum possible profit captured"
+repo: https://github.com/jhastoledo/ifood-crm-case
+app: https://ifood-crm-case-jgmyhbrhvezg2ynhfptape.streamlit.app/
+barras:
+  - {nome: "With model", largura: 90.0, valor: "90%"}
+  - {nome: "Maximum", largura: 100.0, valor: "100%"}
 ---
 
 ::: {.numeros}

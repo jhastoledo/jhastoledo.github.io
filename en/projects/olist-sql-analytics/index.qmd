@@ -2,9 +2,13 @@
 title: "E-commerce Analytics with SQL"
 description: "Relational modeling and SQL from basic to advanced on ~100k Brazilian e-commerce orders, focused on business questions."
 categories: [SQL, Data analysis]
-order: 3
-metric: "17.6%"
-metric-label: "of sellers account for 80% of revenue"
+order: 4
+metric: "80%"
+metric-label: "of revenue comes from 17.6% of sellers"
+repo: https://github.com/jhastoledo/olist_sql_analytics
+barras:
+  - {nome: "Revenue", largura: 80.0, valor: "80%"}
+  - {nome: "Sellers", largura: 17.6, valor: "17.6%"}
 ---
 
 ::: {.numeros}

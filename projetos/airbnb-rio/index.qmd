@@ -1,0 +1,49 @@
+---
+title: "Quanto vale uma diária no Rio?"
+description: "Modelo que estima o preço da diária de um anúncio novo do Airbnb no Rio de Janeiro a partir do cadastro: tamanho, localização, tipo e amenidades."
+categories: [Regressão, Machine Learning]
+order: 1
+metric: "43.847"
+metric-label: "anúncios do Airbnb analisados. Quanto mais claro o ponto, mais cara a diária."
+repo: https://github.com/jhastoledo/airbnb_rio
+app: https://airbnb-rio-jhonnes.streamlit.app/
+mapa: images/airbnb-rio.webp
+mapa-alt: "Mapa de pontos dos anúncios do Airbnb no Rio de Janeiro, mais claros onde a diária é mais cara, como no Leblon e em Ipanema"
+---
+
+::: {.numeros}
+::: {}
+**27%** de erro típico no teste, contra 44% de um chute pela mediana
+:::
+::: {}
+**43.847** anúncios do Rio de Janeiro
+:::
+::: {}
+**2x** mais caro no Leblon do que no Centro, para o mesmo imóvel
+:::
+:::
+
+![Anúncios do Airbnb no Rio. Quanto mais claro o ponto, mais cara a diária. Dados: Inside Airbnb, 22/09/2026 (CC BY 4.0).](../../images/airbnb-rio.webp){.figura fig-alt="Mapa de pontos dos anúncios no Rio de Janeiro"}
+
+## Problema
+
+Quem anuncia um imóvel pela primeira vez não tem histórico para saber quanto cobrar. O modelo responde quanto anúncios com as mesmas características costumam cobrar, usando só o que existe no cadastro, sem avaliações, ocupação ou receita.
+
+## Abordagem
+
+Exploração das 90 colunas originais, criação de variáveis como a distância até a orla e 96 amenidades, e comparação de 5 modelos em validação cruzada agrupada por anfitrião, para que o modelo não reconheça anúncios do mesmo dono. O LightGBM foi ajustado com Optuna e avaliado uma única vez no teste.
+
+## Tecnologias
+
+[Python]{.tag} [scikit-learn]{.tag} [LightGBM]{.tag} [Optuna]{.tag} [SHAP]{.tag} [K-Means]{.tag} [Streamlit]{.tag}
+
+## Resultados
+
+No teste, **metade das previsões erra menos de 27%**, com R² de 0,52. Tamanho e localização dominam o preço, e estar na beira da praia vale até +30%, efeito que some entre 500 m e 1 km da orla. O projeto também mostra onde o modelo falha: preços de bloqueio, em que o anfitrião põe um valor irreal para não alugar, são 4% do teste e concentram 38% do erro quadrático.
+
+::: {.cta}
+[Abrir aplicação](https://airbnb-rio-jhonnes.streamlit.app/){.primary}
+[Ver código no GitHub](https://github.com/jhastoledo/airbnb_rio)
+[Ler relatório](https://jhastoledo.github.io/airbnb_rio/reports/relatorio_final.html)
+[Voltar aos projetos](../../projetos.qmd)
+:::

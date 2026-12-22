@@ -2,9 +2,13 @@
 title: "Análise de e-commerce com SQL"
 description: "Modelagem relacional e SQL do básico ao avançado sobre ~100 mil pedidos de e-commerce brasileiro, com foco em perguntas de negócio."
 categories: [SQL, Análise de dados]
-order: 3
-metric: "17,6%"
-metric-label: "dos vendedores concentram 80% da receita"
+order: 4
+metric: "80%"
+metric-label: "da receita vem de 17,6% dos vendedores"
+repo: https://github.com/jhastoledo/olist_sql_analytics
+barras:
+  - {nome: "Receita", largura: 80.0, valor: "80%"}
+  - {nome: "Vendedores", largura: 17.6, valor: "17,6%"}
 ---
 
 ::: {.numeros}

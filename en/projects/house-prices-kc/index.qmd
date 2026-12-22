@@ -2,9 +2,15 @@
 title: "King County House Prices"
 description: "Predicting prices of 21,613 houses in the Seattle area, with geographic analysis (GeoPandas + Folium) and Ray Tune optimization."
 categories: [Regression, Geospatial data]
-order: 5
+order: 6
 metric: "11.5%"
-metric-label: "mean error (MAPE), versus 43.8% for the baseline"
+metric-label: "mean error (MAPE)"
+repo: https://github.com/jhastoledo/house_prices_kc
+app: https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador
+barras:
+  - {nome: "XGBoost", largura: 26.3, valor: "11.5%"}
+  - {nome: "Linear reg.", largura: 45.4, valor: "19.9%"}
+  - {nome: "Baseline", largura: 100.0, valor: "43.8%"}
 ---
 
 ::: {.numeros}

@@ -2,9 +2,14 @@
 title: "NLP de avaliações Olist"
 description: "Previsão da nota (1–5★) a partir do texto de avaliações em português: TF-IDF + modelos clássicos vs. fine-tuning do BERTimbau."
 categories: [NLP, Deep Learning]
-order: 2
+order: 3
 metric: "0,864"
-metric-label: "de QWK com BERTimbau, contra 0,817 do SVM"
+metric-label: "de concordância (QWK) com a nota real"
+repo: https://github.com/jhastoledo/olist_reviews_nlp
+app: https://olistreviewsnlp-hgzovmxzounkw66isguhmt.streamlit.app/
+barras:
+  - {nome: "BERTimbau", largura: 86.4, valor: "0,864"}
+  - {nome: "SVM", largura: 81.7, valor: "0,817"}
 ---
 
 ::: {.numeros}

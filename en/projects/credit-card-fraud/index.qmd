@@ -2,9 +2,14 @@
 title: "Credit Card Fraud Detection"
 description: "Classifying real fraudulent transactions under extreme class imbalance, on the classic ULB benchmark."
 categories: [Classification, Machine Learning]
-order: 4
+order: 5
 metric: "81%"
-metric-label: "of frauds caught, at 95% precision"
+metric-label: "of frauds caught, with 4 false alarms"
+repo: https://github.com/jhastoledo/credit_card_fraud
+app: https://creditcardfraud-cmcvsav6capkwmbjkeuthe.streamlit.app/
+barras:
+  - {nome: "Recall", largura: 81.1, valor: "81%"}
+  - {nome: "Precision", largura: 95.1, valor: "95%"}
 ---
 
 ::: {.numeros}

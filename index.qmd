@@ -34,7 +34,7 @@ Região de Juiz de Fora]{.local}
 
 [Transformando dados em decisões]{.chamada}
 
-Sou **mestre em Física pela UFJF** e **especialista em Ciência de Dados**, com **12 projetos publicados** que vão do modelo relacional em SQL ao aplicativo em produção.
+Sou **mestre em Física pela UFJF** e **especialista em Ciência de Dados**, com **13 projetos publicados** que vão do modelo relacional em SQL ao aplicativo em produção.
 Da física trago o rigor do método científico: formular hipóteses, medir com cuidado e desconfiar de resultados bons demais.
 Hoje aplico essa base em **Python, SQL, estatística e machine learning** para resolver problemas de negócio de ponta a ponta,
 da exploração dos dados à comunicação dos resultados.
